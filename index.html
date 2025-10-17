@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+
+    <header>
+        <h2> formulário</2> 
+
+    </header>
+    
+<main> 
+
+    <!--form é o conteiner do formulário, onde guarda todos os campos do formulário-->
+    <!--action: indica para onde os dados do formulário serão enviados-->
+    <!--method: indica o método HTTP que será usado para enviar os dados do formulário (GET ou POST)-->
+
+    <form= action="">
+
+    <!--cria uma caixa que agrupa elementos relacionados dentro de um formulário-->
+    <fieldset>
+        <legend>Preencha os campos abaixo</legend>
+
+        <!--label é uma etiqueta-->
+        <label for="nome"> Nome:</label>
+
+        <!--input-->
+        <input type="text" name="nome" id="nome"/>
+
+        <div>   
+
+            <!--placeholder deixa uma opção transparente para demonstrar o modelo deve ser inserido, como por exemplo o campo de e-mail que fica transparente:exemplo@email.com-->
+            
+        <label for="">E-mail:</label>
+        <input type="email" name="email" id="email" placeholder="exemplo@email.com">
+        </div>
+
+        <div>
+        <label for="">Senha:</label>
+        <!--name é o que caracteriza o input e id é onde ocorre a conexão-->
+        <input type="password" name="senha" id="senha">
+        </div>
+
+        <div>
+        <label for="">Data de Nascimento:</label>
+        <input type="date" name="data" id="data">
+        </div>
+
+        <div>
+        <label for="">Telefone:</label>
+        <input type="tel" name="telefone" id="telefone">
+        </div>
+
+        <!--div funciona para deixar o conteúdo separado, um abaixo do outro-->
+        <div>   
+            <label for="">Estado:</label>
+            <select name="estado" id="estado">
+                <option value="">Selecione</option>
+                <option value="SP">São Paulo</option>
+                <option value="RJ">Rio de Janeiro</option>
+                <option value="MG">Minas Gerais</option>
+                <option value="ES">Espirito Santo</option>
+                </select>
+        </div>
+
+        <!--CHECKBOX-->
+
+    </fieldset>
+    <fieldset>
+        <legend>Selecione seu gênero:</legend>
+
+        <!--checkend funciona para deixar marcado automaticamente-->
+
+        <input type="checkbox" name="genero" id="masculino">
+        <label for="masculino">Masculino</label>
+
+        <input type="checkbox" name="genero" id="feminino">
+        <label for="feminino">Feminino</label>
+
+        <input type="checkbox" name="genero" id="outro">
+        <label for="outro">Prefiro não informar</label>
+
+    </fieldset>
+    <fieldset>
+        <legend>Como se identifica:</legend>
+
+         <!--radio serve para selecionar apenas uma opção. O input do tipo radio, precisam trabalhar em grupo. E o grupo é definido através do atributo "name" , todos os "name" precisam ser o mesmo.-->
+
+        <input type="radio" name="identidade" id="cis">
+        <label for="cis">Cisgênero</label>
+        <input type="radio" name="identidade" id="trans">
+        <label for="trans">Transgênero</label>
+        <input type="radio" name="identidade" id="nb">  
+        <label for="nb">Não binário</label>
+    </fieldset>
+
+
+
+</form>
+
+</main>
+
+</body>
+</html>
